@@ -1,0 +1,57 @@
+[
+  {
+    "source": "machine-learning",
+    "target": "source:stackexchange",
+    "type": "has_source"
+  },
+  {
+    "source": "source:stackexchange",
+    "target": "doc:what-are-the-differences-between-numpy-arrays-and-matrices-which-one-should-i-use",
+    "type": "contains"
+  },
+  {
+    "source": "machine-learning",
+    "target": "source:documentation",
+    "type": "has_source"
+  },
+  {
+    "source": "source:documentation",
+    "target": "doc:welcome-to-pytorch-tutorials-pytorch-tutorials-2110cu130-documentation",
+    "type": "contains"
+  },
+  {
+    "source": "source:documentation",
+    "target": "doc:machine-learning-google-for-developers",
+    "type": "contains"
+  },
+  {
+    "source": "source:documentation",
+    "target": "doc:user-guide-scikit-learn-180-documentation",
+    "type": "contains"
+  },
+  {
+    "source": "machine-learning",
+    "target": "source:wikipedia",
+    "type": "has_source"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:machine-learning",
+    "type": "contains"
+  },
+  {
+    "source": "source:stackexchange",
+    "target": "doc:spark-repartition-vs-coalesce",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:attention-machine-learning",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:neural-network-machine-learning",
+    "type": "contains"
+  }
+]

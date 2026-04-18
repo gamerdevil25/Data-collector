@@ -1,0 +1,147 @@
+[
+  {
+    "source": "climate-change",
+    "target": "source:openalex",
+    "type": "has_source"
+  },
+  {
+    "source": "source:openalex",
+    "target": "doc:climate-change-2007-the-physical-science-basis",
+    "type": "contains"
+  },
+  {
+    "source": "climate-change",
+    "target": "source:wikimedia_media",
+    "type": "has_source"
+  },
+  {
+    "source": "source:wikimedia_media",
+    "target": "doc:file20200505-global-warming-variability-global-vs-caribbeansvg",
+    "type": "contains"
+  },
+  {
+    "source": "source:openalex",
+    "target": "doc:climate-change-2007-the-physical-science-basis",
+    "type": "contains"
+  },
+  {
+    "source": "climate-change",
+    "target": "source:wikidata",
+    "type": "has_source"
+  },
+  {
+    "source": "source:wikidata",
+    "target": "doc:climate-change-adaptation",
+    "type": "contains"
+  },
+  {
+    "source": "source:openalex",
+    "target": "doc:climate-change-2007-the-physical-science-basis-contribution-of-working-group-i-to-the-fourth-assessment-report-of-the-intergovernmental-panel-on-climate-change",
+    "type": "contains"
+  },
+  {
+    "source": "climate-change",
+    "target": "source:stackexchange",
+    "type": "has_source"
+  },
+  {
+    "source": "source:stackexchange",
+    "target": "doc:error-parsing-yaml-file-mapping-values-are-not-allowed-here",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikimedia_media",
+    "target": "doc:fileclimate-change-numberedsvg",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikimedia_media",
+    "target": "doc:file20200505-global-warming-variability-northern-vs-southern-hemispheressvg",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikimedia_media",
+    "target": "doc:fileriver-is-dyingjpg",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikimedia_media",
+    "target": "doc:file2050-production-risk-of-commodities-due-to-climate-change-single-stressor-versionsvg",
+    "type": "contains"
+  },
+  {
+    "source": "climate-change",
+    "target": "source:wikipedia",
+    "type": "has_source"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:climate-change",
+    "type": "contains"
+  },
+  {
+    "source": "climate-change",
+    "target": "source:documentation",
+    "type": "has_source"
+  },
+  {
+    "source": "source:documentation",
+    "target": "doc:climate-change-wikipedia",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:climate-change-denial",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:climate-change-mitigation",
+    "type": "contains"
+  },
+  {
+    "source": "climate-change",
+    "target": "source:crossref",
+    "type": "has_source"
+  },
+  {
+    "source": "source:crossref",
+    "target": "doc:extreme-weather-and-climate-change",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikimedia_media",
+    "target": "doc:file20200118-global-warming-and-climate-change-vertical-block-diagram-causes-effects-feedbackpng",
+    "type": "contains"
+  },
+  {
+    "source": "source:crossref",
+    "target": "doc:climate-change-and-you",
+    "type": "contains"
+  },
+  {
+    "source": "source:crossref",
+    "target": "doc:climate-change-and-you",
+    "type": "contains"
+  },
+  {
+    "source": "source:openalex",
+    "target": "doc:climate-change-2001-the-scientific-basis",
+    "type": "contains"
+  },
+  {
+    "source": "source:openalex",
+    "target": "doc:climate-change-2013-the-physical-science-basis",
+    "type": "contains"
+  },
+  {
+    "source": "source:crossref",
+    "target": "doc:climate-change-and-agriculture",
+    "type": "contains"
+  },
+  {
+    "source": "source:crossref",
+    "target": "doc:climate-change-victims",
+    "type": "contains"
+  }
+]

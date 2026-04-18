@@ -1,0 +1,403 @@
+[
+  {
+    "title": "Learn and practise Spanish grammar",
+    "url": "https://espanol.lingolia.com/en/grammar",
+    "source": "documentation",
+    "content": "Learn and practise Spanish grammar Learn and practise Spanish grammar Get to grips with Spanish grammar Like it or not, grammar is an essential (and unavoidable!) part of learning a language: it gives you the building blocks to express yourself confidently and accurately in your target language. Our Spanish grammar section covers all major topics and includes plenty of examples, and\u2014most importantly\u2014plenty of interactive exercises where you can practise every grammar point in detail. Click on a topic to get started! Tenses In most cases, the use of Spanish tenses is not that different from the use of English tenses. One of the most difficult things about Spanish tenses is that the verb conjugation changes for each person \u2013 there is a different ending for I, you, he, etc. Tenses Comparison Indicative The indicative tenses can get confusing, so to make it easier, we compare and contrast the tenses and explain when to use which one. Here you will also find an overview of all the tenses, including tips on construction and usage. Subjunctive Tenses The subjunctive is a grammatical mood that we use to express doubt, subjectivity, wishes or hypotheses. The tenses change their conjugation when we use them in the subjunctive. Verbs Here you will find information on the use of ser and estar as well as on the Spanish gerund, participles, modal verbs, reflexive verbs, passive voice, imperative and subjunctive. The different tenses are explained in the section called \"Tenses\". Nouns In Spanish, nouns are usually used with their articles and can be masculine or feminine (e.g. el gato, la mesa) . For the plural forms, we normally just add \u201cs\u201d or \u201ces\u201d . Articles Articles are the small words that come before a noun. They agree with the noun they describe in terms of gender (masculine/feminine) and number (singular/plural). There are two types of article in Spanish, definite (el/la/los/las) and indefinite (un/una/unos/unas). Pronouns Pronouns are substitutes for nouns ( la mujer \u2192 ella ). There are various types of pronouns: personal, possessive, reflexive, relative, interrogative, demonstrative and indefinite pronouns. Adjectives Adjectives tell us about the character or attributes of a person or thing (e.g. bueno, r\u00e1pido ). Spanish adjectives also have comparative forms, and depending on the noun, they have either a male or female ending. Adverbs Adverbs are words that tell us something about place, time, reason or manner (e.g. aqui, ayer, lementablemente, mucho ). Some adverbs also have comparative forms. Prepositions Prepositions are short words (e.g. en, sobre ) that we use with a noun or pronoun. As prepositions cannot be translated 1:1, even advanced learners of Spanish sometimes have problems using them correctly. Sentence Structure In this section, we explain the word order in Spanish sentences. In particular, we will deal with relative clauses, conditional clauses and reported speech. Grammar Tenses Indicative Tenses Subjunctive Tense Comparison Verbs Verb Conjugator Nouns Articles Pronouns & Determiners Adjectives Adverbs Quantifiers Prepositions Sentence Structure Vocabulary Top 50 Spanish Verbs Numbers, Dates and Time Countries Words with/without an accent Homonyms Confusing Words Connectives Themed Vocabulary Spanish Idioms Vocabulary Calendar Listening/Reading Listening Comprehension Reading Comprehension Spelling Rules Accent Rules Punctuation Help Glossary Sitemap Spanish",
+    "topic": "spanish language",
+    "subtopic": "documentation",
+    "fetched_at": "2026-04-15T16:33:52.453827+00:00",
+    "content_hash": "3b61c01581577edc3aa55bdab92f75402810f25291f723f7da42ecf903149dac",
+    "source_quality": 0.97,
+    "content_quality": 0.8303,
+    "ranking_score": 0.6867438732006805,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "repetitive",
+      "structured"
+    ],
+    "metadata": {
+      "collector": "DocumentationScraper",
+      "source_quality": 0.97,
+      "dataset_type": "text",
+      "quality_score": 0.6867438732006805,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "diverse",
+        "structured"
+      ],
+      "word_count": 525,
+      "sentence_count": 35,
+      "unique_token_ratio": 0.4822,
+      "repeated_token_ratio": 0.5178,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "In OS X Lion, LANG is not set to UTF-8, how to fix it?",
+    "url": "https://stackoverflow.com/questions/7165108/in-os-x-lion-lang-is-not-set-to-utf-8-how-to-fix-it",
+    "source": "stackexchange",
+    "content": "I try to setup postgress in OS X Lion, and find that is not correctly setup the LOCALE environment var. This is what is set: LANG= LC_COLLATE=\"C\" LC_CTYPE=\"C\" LC_MESSAGES=\"C\" LC_MONETARY=\"C\" LC_NUMERIC=\"C\" LC_TIME=\"C\" LC_ALL= I expect something with UTF-8. This is a clean OS X Lion setup, with spanish language. I don't move anything. I don't know how setup it to UTF-8. In the terminal settings, is check UTF-8 and set LOCALE in open, despite that don't work.",
+    "topic": "spanish language",
+    "subtopic": "community_qna",
+    "fetched_at": "2026-04-15T16:34:00.257376+00:00",
+    "content_hash": "a59cfccc526fdb23a6c0923066901ff11524cd42974720220264c500809da298",
+    "source_quality": 0.72,
+    "content_quality": 0.6882,
+    "ranking_score": 0.6349838709677419,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "repetitive",
+      "structured"
+    ],
+    "metadata": {
+      "collector": "StackExchangeApiCollector",
+      "source_quality": 0.72,
+      "dataset_type": "text",
+      "quality_score": 0.6349838709677419,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "diverse",
+        "structured"
+      ],
+      "word_count": 77,
+      "sentence_count": 6,
+      "unique_token_ratio": 0.5699,
+      "repeated_token_ratio": 0.4301,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "Set Locale programmatically",
+    "url": "https://stackoverflow.com/questions/4985805/set-locale-programmatically",
+    "source": "stackexchange",
+    "content": "My app supports 3 (soon 4) languages. Since several locales are quite similar I'd like to give the user the option to change locale in my application, for instance an Italian person might prefer Spanish over English. Is there a way for the user to select among the locales that are available for the application and then change what locale is used? I don't see it as a problem to set locale for each Activity since it is a simple task to perform in a base class.",
+    "topic": "spanish language",
+    "subtopic": "community_qna",
+    "fetched_at": "2026-04-15T16:34:00.257104+00:00",
+    "content_hash": "57d03156fdf959ddb7bdcc70f67f8040422470464f6b3f635c4fba667af4990a",
+    "source_quality": 0.72,
+    "content_quality": 0.6747,
+    "ranking_score": 0.6207837736975669,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "repetitive"
+    ],
+    "metadata": {
+      "collector": "StackExchangeApiCollector",
+      "source_quality": 0.72,
+      "dataset_type": "text",
+      "quality_score": 0.6207837736975669,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "diverse"
+      ],
+      "word_count": 87,
+      "sentence_count": 4,
+      "unique_token_ratio": 0.6897,
+      "repeated_token_ratio": 0.3103,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "Detect Browser Language in PHP",
+    "url": "https://stackoverflow.com/questions/3770513/detect-browser-language-in-php",
+    "source": "stackexchange",
+    "content": "I use the following PHP script as index for my website. This script should include a specific page depending on the browser's language (automatically detected). This script does not work well with all browsers, so it always includes index_en.php for any detected language (the cause of the problem is most probably an issue with some Accept-Language header not being considered). Could you please suggest me a more robust solution? <?php // Open session var session_start(); // views: 1 = first visit; >1 = second visit // Detect language from user agent browser function lixlpixel_get_env_var($Var) { if(empty($GLOBALS[$Var])) { $GLOBALS[$Var]=(!empty($GLOBALS['_SERVER'][$Var]))? $GLOBALS['_SERVER'][$Var] : (!empty($GLOBALS['HTTP_SERVER_VARS'][$Var])) ? $GLOBALS['HTTP_SERVER_VARS'][$Var]:''; } } function lixlpixel_detect_lang() { // Detect HTTP_ACCEPT_LANGUAGE & HTTP_USER_AGENT. lixlpixel_get_env_var('HTTP_ACCEPT_LANGUAGE'); lixlpixel_get_env_var('HTTP_USER_AGENT'); $_AL=strtolower($GLOBALS['HTTP_ACCEPT_LANGUAGE']); $_UA=strtolower($GLOBALS['HTTP_USER_AGENT']); // Try to detect Primary language if several languages are accepted. foreach($GLOBALS['_LANG'] as $K) { if(strpos($_AL, $K)===0) return $K; } // Try to detect any language if not yet detected. foreach($GLOBALS['_LANG'] as $K) { if(strpos($_AL, $K)!==false) return $K; } foreach($GLOBALS['_LANG'] as $K) { //if(preg_match(\"/[[( ]{$K}[;,_-)]/\",$_UA)) // matching other letters (create an error for seo spyder) return $K; } // Return default language if language is not yet detected. return $GLOBALS['_DLANG']; } // Define default language. $GLOBALS['_DLANG']='en'; // Define all available languages. // WARNING: uncomment all available languages $GLOBALS['_LANG'] = array( 'af', // afrikaans. 'ar', // arabic. 'bg', // bulgarian. 'ca', // catalan. 'cs', // czech. 'da', // danish. 'de', // german. 'el', // greek. 'en', // english. 'es', // spanish. 'et', // estonian. 'fi', // finnish. 'fr', // french. 'gl', // galician. 'he', // hebrew. 'hi', // hindi. 'hr', // croatian. 'hu', // hungarian. 'id', // indonesian. 'it', // italian. 'ja', // japanese. 'ko', // korean. 'ka', // georgian. 'lt', // lithuanian. 'lv', // latvian. 'ms', // malay. 'nl', // dutch. 'no', // norwegian. 'pl', // polish. 'pt', // portuguese. 'ro', // romanian. 'ru', // russian. 'sk', // slovak. 'sl', // slovenian. 'sq', // albanian. 'sr', // serbian. 'sv', // swedish. 'th', // thai. 'tr', // turkish. 'uk', // ukrainian. 'zh' // chinese. ); // Redirect to the correct location. // Example Implementation aff var lang to name file /* echo 'The Language detected is: '.lixlpixel_detect_lang(); // For Demonstration echo \"<br />\"; */ $lang_var = lixlpixel_detect_lang(); //insert lang var system in a new var for conditional statement /* echo \"<br />\"; echo $lang_var; // print var for trace echo \"<br />\"; */ // Insert the right page iacoording with the language in the browser switch ($lang_var){ case \"fr\": //echo \"PAGE DE\"; include(\"index_fr.php\");//include check session DE break; case \"it\": //echo \"PAGE IT\"; include(\"index_it.php\"); break; case \"en\": //echo \"PAGE EN\"; include(\"index_en.php\"); break; default: //echo \"PAGE EN - Setting Default\"; include(\"index_en.php\");//include EN in all other cases of different lang detection break; } ?>",
+    "topic": "spanish language",
+    "subtopic": "community_qna",
+    "fetched_at": "2026-04-15T16:34:00.257307+00:00",
+    "content_hash": "373627f70878078ba15ffb360e09e48a0529ea4c140fa7ddb676649f38036ad1",
+    "source_quality": 0.72,
+    "content_quality": 0.8327,
+    "ranking_score": 0.610445309209173,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "repetitive",
+      "structured"
+    ],
+    "metadata": {
+      "collector": "StackExchangeApiCollector",
+      "source_quality": 0.72,
+      "dataset_type": "text",
+      "quality_score": 0.610445309209173,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "diverse",
+        "structured"
+      ],
+      "word_count": 447,
+      "sentence_count": 65,
+      "unique_token_ratio": 0.5075,
+      "repeated_token_ratio": 0.4925,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "Languages of Spain",
+    "url": "https://en.wikipedia.org/wiki/Languages_of_Spain",
+    "source": "wikipedia",
+    "content": "The majority of the languages of Spain belong to the Romance language family. Spanish is the only language with official status throughout the country. Four other languages regionally hold co-official status alongside Spanish: Catalan/Valencian, Galician, Basque, and Aranese. Basque is the only language with official status in Spain that is neither Romance nor Indo-European. Spanish is the most widely spoken language, used by approximately 99% of the population as a first or second language. Catalan/Valencian is the first language of 10.5% of the population, followed by Galician at 3.8% and Basque at 1.4%. Immigration has also introduced communities of speakers of Arabic, Romanian, and English, among others. Other regional languages are spoken in Spain but do not have co-official status. Of these, Aragonese, Asturleonese varieties, and Fala enjoy legal protection or cultural recognition.",
+    "topic": "spanish language",
+    "subtopic": "Languages of Spain",
+    "fetched_at": "2026-04-15T16:33:58.235563+00:00",
+    "content_hash": "33e149abcbc26b6ef9de026d250abc393b288471a544b60993d993b68731f3b8",
+    "source_quality": 0.72,
+    "content_quality": 0.8412,
+    "ranking_score": 0.6039172576832151,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "repetitive",
+      "structured"
+    ],
+    "metadata": {
+      "collector": "WikipediaApiCollector",
+      "source_quality": 0.72,
+      "dataset_type": "text",
+      "quality_score": 0.6039172576832151,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "diverse",
+        "structured"
+      ],
+      "word_count": 133,
+      "sentence_count": 12,
+      "unique_token_ratio": 0.5957,
+      "repeated_token_ratio": 0.4043,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "Spanish - Wikibooks, open books for an open world",
+    "url": "https://en.wikibooks.org/wiki/Spanish",
+    "source": "documentation",
+    "content": "Spanish 28 languages Afrikaans \u0627\u0644\u0639\u0631\u0628\u064a\u0629 Az\u0259rbaycanca \u0411\u0435\u043b\u0430\u0440\u0443\u0441\u043a\u0430\u044f \u09ac\u09be\u0982\u09b2\u09be \u010ce\u0161tina Dansk Deutsch Esperanto Espa\u00f1ol \u0641\u0627\u0631\u0633\u06cc Fran\u00e7ais \u05e2\u05d1\u05e8\u05d9\u05ea Hrvatski \u00cdslenska Italiano \u65e5\u672c\u8a9e \ud55c\uad6d\uc5b4 Limburgs Nederlands Polski Portugu\u00eas \u0420\u0443\u0441\u0441\u043a\u0438\u0439 \u0e44\u0e17\u0e22 T\u00fcrk\u00e7e \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 Ti\u1ebfng Vi\u1ec7t \u4e2d\u6587 Edit links Book Discussion English Read Edit Edit source View history Tools Tools move to sidebar hide Actions Read Edit Edit source View history General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Sister projects Wikipedia Wikiversity Wiktionary Wikiquote Wikisource Wikinews Wikivoyage Commons Wikidata MediaWiki Meta-Wiki Print/export Create a collection Download as PDF Printable version In other projects Wikimedia Commons Wikifunctions Wikipedia Wikiquote Wikivoyage Wikidata item Appearance move to sidebar hide From Wikibooks, open books for an open world Spanish is a featured book on Wikibooks because it contains substantial content, it is well-formatted, and the Wikibooks community has decided to feature it on the main page or in other places. Please continue to improve it and thanks for the great work so far! You can edit its advertisement template . See also the Wikibooks Spanish by Choice and The Wrong Way To Learn Spanish . Wikipedia has related information at Spanish language . English Wiktionary has related information at Category:Spanish language . Spanish edition of Wikibooks . A printable version of Spanish is available. ( edit it ) A PDF version is available. ( info ) I This is a Category I Language . Continue to the Main Contents Page Retrieved from \" https://en.wikibooks.org/w/index.php?title=Spanish&oldid=4537993 \" Categories : Category 1 Languages Book:Spanish Shelf:Spanish language Hidden categories: Featured books Books with print version Books with PDF version Subject:Spanish language Subject:Spanish language/all books Subject:Languages of Europe/all books Subject:Languages/all books Subject:Books by subject/all books Book:Wikibooks Stacks/Books Shelf:Spanish language/all books Department:Languages/all books Shelf:Languages of Europe/all books Alphabetical/S Completed books Books by completion status/all books",
+    "topic": "spanish language",
+    "subtopic": "documentation",
+    "fetched_at": "2026-04-15T16:33:44.895444+00:00",
+    "content_hash": "74adbcaaf25405be585cfd2bae8d0274c00245c41d87dfbbf70510b935599f14",
+    "source_quality": 0.97,
+    "content_quality": 0.6142,
+    "ranking_score": 0.6025842863348401,
+    "quality_tags": [
+      "accepted",
+      "boilerplate",
+      "diverse",
+      "link_heavy",
+      "repetitive",
+      "structured"
+    ],
+    "metadata": {
+      "collector": "DocumentationScraper",
+      "source_quality": 0.97,
+      "dataset_type": "text",
+      "quality_score": 0.6025842863348401,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "boilerplate",
+        "link_heavy",
+        "diverse",
+        "structured"
+      ],
+      "word_count": 301,
+      "sentence_count": 14,
+      "unique_token_ratio": 0.5234,
+      "repeated_token_ratio": 0.4766,
+      "boilerplate_hits": 1
+    }
+  },
+  {
+    "title": "Judaeo-Spanish",
+    "url": "https://en.wikipedia.org/wiki/Judaeo-Spanish",
+    "source": "wikipedia",
+    "content": "Judaeo-Spanish or Judeo-Spanish (autonym Djudeo-Espanyol, Hebrew script: \u05d2\u05bf\u05d5\u05d3\u05bf\u05d9\u05d0\u05d5\u05be\u05d0\u05d9\u05e1\u05e4\u05d0\u05e0\u05d9\u05d9\u05d5\u05dc), also known as Ladino or Judezmo, Sephardi or Spaniolit, is a Romance language derived from Castilian Old Spanish. It has been spoken by Sephardic Jews since they were expelled from the Iberian Peninsula after the Edict of Expulsion, and with their migrations it spread throughout the Ottoman Empire (the Balkans, Greece, Turkey, West Asia, and North Africa) as well as France, Italy, the Netherlands, Morocco, and England. It is today spoken mainly by Sephardic minorities in more than 30 countries, with most speakers residing currently in Israel. Although it has no official status in any country, it has been acknowledged as a minority language in Bosnia and Herzegovina, Israel, and France. In 2017, it was formally recognised by the Royal Spanish Academy. The core vocabulary of Judaeo-Spanish is Old Spanish, and it has numerous elements from the other old Romance languages of the Iberian Peninsula: Aragonese language, Old Catalan, Asturleonese, Galician-Portuguese, and Andalusi Romance. The language has been further influenced by Ottoman Turkish and Semitic vocabulary, such as Hebrew, Aramaic, and Arabic\u2014especially in the domains of religion, law, and spirituality\u2014and most of the vocabulary for new and modern concepts has been adopted through French and Italian. Furthermore, the language is influenced to a lesser degree by other local languages of the Balkans, such as Greek, Bulgarian, and Serbo-Croatian. Historically, the Rashi script and its cursive form Solitreo have been the main orthographies for writing Ladino. However, today it is mainly written with the Latin alphabet, though some other alphabets such as Hebrew and Cyrillic are still in use. Judaeo-Spanish has been known also by other names, such as: Espa\u00f1ol (Espanyol, Spaniol, Spaniolish, Espanioliko), Judi\u00f3 (Judyo, Djudyo) or Jidi\u00f3 (Jidyo, Djidyo), Judesmo (Judezmo, Djudezmo), Sefaradh\u00ed (Sefaradi) or \u1e24aket\u00eda (in North Africa). In Turkey, and formerly in the Ottoman Empire, it has been traditionally called Yahudice in Turkish, meaning the 'Jewish language.' In Israel, Hebrew speakers usually call the language Ladino, Espanyolit or Spanyolit. Ladino, once the Jewish lingua franca of the Adriatic Sea, the Balkans, and the Middle East, and renowned for its rich literature, especially in Salonika, today is under serious threat of extinction. Most native speakers are elderly, and the language is not transmitted to their children or grandchildren for various reasons; consequently, all Judeo-Spanish-speaking communities are undergoing a language shift. In 2018, four native speakers in Bosnia were identified; however, two of them have since died, David Kamhi in 2021 and Moris Albahari in late 2022. In some expatriate communities in Spain, Latin America, and elsewhere, there is a threat of assimilation by modern Spanish. It is experiencing, however, a minor revival among Sephardic communities, especially in music.",
+    "topic": "spanish language",
+    "subtopic": "Judaeo-Spanish",
+    "fetched_at": "2026-04-15T16:33:58.235469+00:00",
+    "content_hash": "12a5723c71a1d34cdbbf1c94249013b639e423e23cc4187fcadeb9462ae370ea",
+    "source_quality": 0.72,
+    "content_quality": 0.8331,
+    "ranking_score": 0.5957895878524945,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "repetitive",
+      "structured"
+    ],
+    "metadata": {
+      "collector": "WikipediaApiCollector",
+      "source_quality": 0.72,
+      "dataset_type": "text",
+      "quality_score": 0.5957895878524945,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "diverse",
+        "structured"
+      ],
+      "word_count": 448,
+      "sentence_count": 18,
+      "unique_token_ratio": 0.5119,
+      "repeated_token_ratio": 0.4881,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "Spanish language",
+    "url": "https://en.wikipedia.org/wiki/Spanish_language",
+    "source": "wikipedia",
+    "content": "Spanish (espa\u00f1ol) or Castilian (castellano) is a Romance language of the Indo-European language family that evolved from the Vulgar Latin spoken on the Iberian Peninsula of Europe. It originated in the Kingdom of Castile, a historical kingdom in north-central Spain. Today, it is a global language with 519 million native speakers, mainly in the Americas and Spain, and about 636 million speakers total, including second-language speakers. Spanish is the official language of 20 countries, as well as one of the six official languages of the United Nations. Spanish is the world's second-most spoken native language after Mandarin Chinese; the world's fourth-most spoken language overall after English, Mandarin Chinese, and Hindustani (Hindi-Urdu); and the world's most widely spoken Romance language. The country with the largest population of native speakers is Mexico. Spanish is part of the Ibero-Romance language group, in which the language is also known as Castilian (castellano). The group evolved from several dialects of Vulgar Latin in Iberia after the collapse of the Western Roman Empire in the 5th century. The oldest Latin texts with traces of Spanish come from mid-northern Iberia in the 9th century, and the first systematic written use of the language happened in Toledo, a prominent city of the Kingdom of Castile, in the 13th century. Spanish colonialism in the early modern period spurred the introduction of the language to overseas locations, most notably to the Americas. As a Romance language, Spanish is a descendant of Latin. About 75% of modern Spanish vocabulary is Latin in origin, including Latin borrowings from Ancient Greek. Alongside English and French, it is also one of the most taught foreign languages throughout the world. Spanish is well represented in the humanities and social sciences. Spanish is also the third most used language on the internet by number of users after English and Chinese and the second most used language by number of websites after English. Spanish is used as an official language by many international organizations, including the United Nations, European Union, Organization of American States, Union of South American Nations, Community of Latin American and Caribbean States, African Union, and others.",
+    "topic": "spanish language",
+    "subtopic": "Spanish language",
+    "fetched_at": "2026-04-15T16:33:58.235759+00:00",
+    "content_hash": "1bca495a272e6504c64336afe7dda07d5093ff2719ab56b48d24f1daac6e740f",
+    "source_quality": 0.72,
+    "content_quality": 0.8246,
+    "ranking_score": 0.5819578428489133,
+    "quality_tags": [
+      "accepted",
+      "repetitive",
+      "structured"
+    ],
+    "metadata": {
+      "collector": "WikipediaApiCollector",
+      "source_quality": 0.72,
+      "dataset_type": "text",
+      "quality_score": 0.5819578428489133,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "structured"
+      ],
+      "word_count": 353,
+      "sentence_count": 16,
+      "unique_token_ratio": 0.4227,
+      "repeated_token_ratio": 0.5773,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "File:Spanish girl at Las Fallas (Valencia Spain Spring Festival) 2013.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spanish_girl_at_Las_Fallas_(Valencia_Spain_Spring_Festival)_2013.jpg",
+    "source": "wikimedia_media",
+    "content": "File:Spanish girl at Las Fallas (Valencia Spain Spring Festival) 2013.jpg Las Fallas, Valencia Spain Spring Festival, the building and burning of the Falla 15th to 19th March. Europe's largest and longest street party, an exuberant, anarchic, round the clock swirl of fireworks, music, explosions and fire that brings an estimated two million visitors to the city. The more than 350 fallas are giant sculptures of papier mach\u00e9 and wood. They satirise celebrities and politicians and local customs. The crem\u00e0 after midnight on 19th March is when every falla goes up in flames except for one small ninot. keith ellwood from Valencia Spain, Spain CC BY 2.0",
+    "topic": "spanish language",
+    "subtopic": "image",
+    "fetched_at": "2026-04-15T16:33:55.991612+00:00",
+    "content_hash": "f4f6b1198ed5b380ee3d4c658b302a743f8800459abdc985ef87d6be91edceb7",
+    "source_quality": 0.83,
+    "content_quality": 0.8072,
+    "ranking_score": 0.4128440366972478,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "structured"
+    ],
+    "metadata": {
+      "dataset_type": "image",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Spanish_girl_at_Las_Fallas_%28Valencia_Spain_Spring_Festival%29_2013.jpg",
+      "mime": "image/jpeg",
+      "size": 7424883,
+      "collector": "WikimediaMediaCollector",
+      "source_quality": 0.83,
+      "quality_score": 0.4128440366972478,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "diverse",
+        "structured"
+      ],
+      "word_count": 106,
+      "sentence_count": 7,
+      "unique_token_ratio": 0.7523,
+      "repeated_token_ratio": 0.2477,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "File:Countries with Spanish as an official language.svg",
+    "url": "https://commons.wikimedia.org/wiki/File:Countries_with_Spanish_as_an_official_language.svg",
+    "source": "wikimedia_media",
+    "content": "File:Countries with Spanish as an official language.svg Spanish is sole official language at the national level Spanish a co-official language Ichwan Palongengi CC BY-SA 3.0",
+    "topic": "spanish language",
+    "subtopic": "image",
+    "fetched_at": "2026-04-15T16:33:55.991486+00:00",
+    "content_hash": "4189656ca3944a39fefedb1fb7ccb9e61863a9f5cc0f733534326eb594984163",
+    "source_quality": 0.83,
+    "content_quality": 0.4083,
+    "ranking_score": 0.33,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "short"
+    ],
+    "metadata": {
+      "dataset_type": "image",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Countries_with_Spanish_as_an_official_language.svg",
+      "mime": "image/svg+xml",
+      "size": 1592702,
+      "collector": "WikimediaMediaCollector",
+      "source_quality": 0.83,
+      "quality_score": 0.33,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "short",
+        "diverse"
+      ],
+      "word_count": 25,
+      "sentence_count": 2,
+      "unique_token_ratio": 0.8,
+      "repeated_token_ratio": 0.2,
+      "boilerplate_hits": 0
+    }
+  },
+  {
+    "title": "File:Spanish Civil War - Mass grave - Est\u00e9par, Burgos.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spanish_Civil_War_-_Mass_grave_-_Est%C3%A9par,_Burgos.jpg",
+    "source": "wikimedia_media",
+    "content": "File:Spanish Civil War - Mass grave - Est\u00e9par, Burgos.jpg One of the mass graves discovered in an excavation from July\u2013August of 2014 at Est\u00e9par ( Burgos ). Dating from the start of the Spanish Civil War , the grave contains twenty-six republicans who were killed by nationalists in August-September 1936, possibly released prisoners on September 29 and 30, 1936 and part of a purge of 2500 executions in the area. For more information in English, see [1] (Note: goes rather political at the end of that source). Mario Modesto Mata CC BY-SA 4.0",
+    "topic": "spanish language",
+    "subtopic": "image",
+    "fetched_at": "2026-04-15T16:33:55.991565+00:00",
+    "content_hash": "cf18ab2126769048e69fee23943161744360e6b114602958ca1aa9edec34457c",
+    "source_quality": 0.83,
+    "content_quality": 0.7278,
+    "ranking_score": 0.28670103092783505,
+    "quality_tags": [
+      "accepted",
+      "diverse",
+      "repetitive",
+      "structured"
+    ],
+    "metadata": {
+      "dataset_type": "image",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Spanish_Civil_War_-_Mass_grave_-_Est%C3%A9par%2C_Burgos.jpg",
+      "mime": "image/jpeg",
+      "size": 3277258,
+      "collector": "WikimediaMediaCollector",
+      "source_quality": 0.83,
+      "quality_score": 0.28670103092783505,
+      "quality_reason": "accepted",
+      "quality_tags": [
+        "repetitive",
+        "diverse",
+        "structured"
+      ],
+      "word_count": 93,
+      "sentence_count": 5,
+      "unique_token_ratio": 0.7113,
+      "repeated_token_ratio": 0.2887,
+      "boilerplate_hits": 0
+    }
+  }
+]

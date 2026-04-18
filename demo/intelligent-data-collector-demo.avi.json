@@ -1,0 +1,17 @@
+{
+  "prompt": "Short problem and solution demo for the Intelligent Data Collector: messy AI training data becomes clean searchable cited datasets.",
+  "title": "Problem To Solution Demo",
+  "output": "D:\\Data collector\\demo\\intelligent-data-collector-demo.avi",
+  "format": "avi",
+  "seconds": 24.0,
+  "fps": 4,
+  "width": 640,
+  "height": 360,
+  "style": "pixel",
+  "seed": 12758042076782129864,
+  "storyboard": "D:\\Data collector\\demo\\data-collector-demo-storyboard.json",
+  "scene_count": 8,
+  "generated_at": "2026-04-18T17:01:14Z",
+  "generator": "generate-video/scripts/generate_video.py",
+  "mode": "procedural"
+}

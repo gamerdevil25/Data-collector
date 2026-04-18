@@ -1,0 +1,68 @@
+{
+  "scenes": [
+    {
+      "title": "Problem: AI Data Is Messy",
+      "bullets": [
+        "Training data lives across APIs, catalogs, docs, Q&A, and media sites",
+        "Teams waste time collecting, cleaning, deduplicating, and tracking sources",
+        "Every format needs a different export path"
+      ]
+    },
+    {
+      "title": "Problem: Quality Is Hard To Prove",
+      "bullets": [
+        "Raw pages can be noisy, duplicated, or poorly matched to the topic",
+        "Licenses and source metadata are easy to lose",
+        "Search and RAG need chunks, embeddings, and indexes before data is useful"
+      ]
+    },
+    {
+      "title": "Solution: Collector Studio",
+      "bullets": [
+        "Enter a topic such as Python programming or climate change",
+        "Select one or many outputs: Markdown, CSV, JSON, text, media, time-series, graph",
+        "Run the same flow from the dashboard, FastAPI, or CLI"
+      ]
+    },
+    {
+      "title": "Solution: API First Pipeline",
+      "bullets": [
+        "Uses real sources: OpenAlex, Crossref, Data.gov, Wikidata, Openverse, Wikipedia, Wikimedia, Stack Exchange",
+        "Normalizes topics, generates keywords, and prefers official APIs",
+        "Scraping is only a fallback where appropriate"
+      ]
+    },
+    {
+      "title": "Solution: Clean And Rank",
+      "bullets": [
+        "Cleans HTML, removes duplicates, and ranks documents by source quality and topic fit",
+        "Keeps public source, URL, and license metadata attached",
+        "Saves raw records for audit and rebuilds"
+      ]
+    },
+    {
+      "title": "Solution: Export Real Artifacts",
+      "bullets": [
+        "Writes category-based Markdown plus processed dataset folders",
+        "Creates CSV tables, JSON payloads, text corpora, media manifests, timelines, nodes, and edges",
+        "Tracks every artifact by topic, type, path, size, and modified time"
+      ]
+    },
+    {
+      "title": "Solution: Search And RAG",
+      "bullets": [
+        "Chunks textual data with metadata enrichment",
+        "Embeds with sentence-transformers or deterministic fallback",
+        "Builds FAISS indexes, then returns ranked search results and cited answers"
+      ]
+    },
+    {
+      "title": "Result: One Trustable Workflow",
+      "bullets": [
+        "Collect one topic into many training-data formats",
+        "Inspect corpus stats, generated artifacts, vector counts, and sample chunks",
+        "Move from raw public data to searchable, cited AI datasets"
+      ]
+    }
+  ]
+}

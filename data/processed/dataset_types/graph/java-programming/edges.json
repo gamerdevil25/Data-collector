@@ -1,0 +1,47 @@
+[
+  {
+    "source": "java-programming",
+    "target": "source:stackexchange",
+    "type": "has_source"
+  },
+  {
+    "source": "source:stackexchange",
+    "target": "doc:what-does-quotcould-not-find-or-load-main-classquot-mean",
+    "type": "contains"
+  },
+  {
+    "source": "java-programming",
+    "target": "source:documentation",
+    "type": "has_source"
+  },
+  {
+    "source": "source:documentation",
+    "target": "doc:java-programming-language-wikipedia",
+    "type": "contains"
+  },
+  {
+    "source": "java-programming",
+    "target": "source:wikipedia",
+    "type": "has_source"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:java-software-platform",
+    "type": "contains"
+  },
+  {
+    "source": "source:stackexchange",
+    "target": "doc:what-exactly-is-apache-camel",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:scala-programming-language",
+    "type": "contains"
+  },
+  {
+    "source": "source:wikipedia",
+    "target": "doc:java-programming-language",
+    "type": "contains"
+  }
+]

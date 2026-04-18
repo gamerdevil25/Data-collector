@@ -1,0 +1,9 @@
+title,url,source,topic,subtopic,source_quality,content_quality,dataset_type
+What are the differences between numpy arrays and matrices? Which one should I use?,https://stackoverflow.com/questions/4151128/what-are-the-differences-between-numpy-arrays-and-matrices-which-one-should-i-u,stackexchange,machine learning,community_qna,0.84,0.7771713902719266,text
+Welcome to PyTorch Tutorials — PyTorch Tutorials 2.11.0+cu130 documentation,https://pytorch.org/tutorials/,documentation,machine learning,documentation,0.97,0.7368,text
+Machine Learning  |  Google for Developers,https://developers.google.com/machine-learning/crash-course,documentation,machine learning,documentation,0.97,0.828,text
+User Guide — scikit-learn 1.8.0 documentation,https://scikit-learn.org/stable/user_guide.html,documentation,machine learning,documentation,0.97,0.7419,text
+Machine learning,https://en.wikipedia.org/wiki/Machine_learning,wikipedia,machine learning,Machine learning,0.72,0.8419,text
+Spark - repartition() vs coalesce(),https://stackoverflow.com/questions/31610971/spark-repartition-vs-coalesce,stackexchange,machine learning,community_qna,0.84,0.6668,text
+Attention (machine learning),https://en.wikipedia.org/wiki/Attention_(machine_learning),wikipedia,machine learning,Attention (machine learning),0.72,0.8413,text
+Neural network (machine learning),https://en.wikipedia.org/wiki/Neural_network_(machine_learning),wikipedia,machine learning,Neural network (machine learning),0.72,0.8359,text

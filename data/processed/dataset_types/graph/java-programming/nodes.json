@@ -1,0 +1,52 @@
+[
+  {
+    "id": "java-programming",
+    "label": "java programming",
+    "type": "topic"
+  },
+  {
+    "id": "source:stackexchange",
+    "label": "stackexchange",
+    "type": "source"
+  },
+  {
+    "id": "doc:what-does-quotcould-not-find-or-load-main-classquot-mean",
+    "label": "What does &quot;Could not find or load main class&quot; mean?",
+    "type": "text"
+  },
+  {
+    "id": "source:documentation",
+    "label": "documentation",
+    "type": "source"
+  },
+  {
+    "id": "doc:java-programming-language-wikipedia",
+    "label": "Java (programming language) - Wikipedia",
+    "type": "text"
+  },
+  {
+    "id": "source:wikipedia",
+    "label": "wikipedia",
+    "type": "source"
+  },
+  {
+    "id": "doc:java-software-platform",
+    "label": "Java (software platform)",
+    "type": "text"
+  },
+  {
+    "id": "doc:what-exactly-is-apache-camel",
+    "label": "What exactly is Apache Camel?",
+    "type": "text"
+  },
+  {
+    "id": "doc:scala-programming-language",
+    "label": "Scala (programming language)",
+    "type": "text"
+  },
+  {
+    "id": "doc:java-programming-language",
+    "label": "Java (programming language)",
+    "type": "text"
+  }
+]
